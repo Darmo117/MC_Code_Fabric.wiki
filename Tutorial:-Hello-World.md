@@ -25,5 +25,4 @@ This will load and run the script you have just written. You should now see the 
 
 And that’s it, you’ve successfully written and launched your first script.
 
-For the full language documentation, see [this page](./User-Documentation).
-To learn how to use command arguments, see [this page](./Tutorial:-Command-Arguments).
+Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
