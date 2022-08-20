@@ -6,6 +6,8 @@ var b := 2;
 ```
 You must always specify an initial value when declaring a variable, i.e. you cannot write `const a;` or `var a;`.
 
+Declaring an already declared variable will raise an error.
+
 As MC Code is a dynamically typed language, variables may take values of any type at any time.
 
 ## Visibility
@@ -35,6 +37,12 @@ if cond then
 end
 ```
 
+You can use the instruction `del` to delete a variable whenever you want:
+- `del a;`: deletes the variable `a`
+- `del a[b];`: deletes the entry with key `b` from `a`
+
+If the variable to delete does not exist, an error will be raised.
+
 # Operators
 One important aspect of the language is that all assigment operators perform a *copy* of the value before assigning it to the variable.
 
@@ -42,7 +50,7 @@ There exist three types of operators: unary, binary and ternary. *Notice*: opera
 
 One important aspect of the language is that all assigment operators perform a *copy* of the value before assigning it to the variable.
 
-There are two unary operators:
+There are 2 unary operators:
 - `-a`<sup>†</sup>: opposite of `a`
 - `not a`<sup>†</sup>: negation of `a`
 
