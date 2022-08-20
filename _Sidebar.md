@@ -1,4 +1,7 @@
 - [Home](.)
+- Tutorials
+  - [Hello World](./Tutorial:-Hello-World)
+  - [Command Arguments](./Tutorial:-Command-Arguments)
 - [Language Documentation](./Language-Documentation)
   - [User Documentation](./User-Documentation)
   - [Developper Documentation](./Developper-Documentation)
