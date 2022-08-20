@@ -27,7 +27,7 @@ In the example above, the variable `a` will be accessible and editable through i
 In order to use the `editable` keyword, the variable must be public and not constant.
 
 ## Life-cycle
-Any variable declared within a [control structure](./Tutorial:-Control-Structures) will be deleted when the execution reaches the end of the block.
+Any variable declared within a [control structure](./Tutorial:-Control-Structures) or [function](./Tutorial:-Functions) will be deleted when the execution reaches the end of the block/function.
 
 For instance, in the following code, when the execution reaches the end of the if block, the variable `a` will be deleted and thus not accessible outside of it:
 ```
