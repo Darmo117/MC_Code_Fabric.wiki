@@ -1,5 +1,5 @@
 - [Home](.)
-- Tutorials
+- [Tutorials](./Tutorials)
   - [Hello World](./Tutorial:-Hello-World)
   - [Command Arguments](./Tutorial:-Command-Arguments)
 - [Language Documentation](./Language-Documentation)
