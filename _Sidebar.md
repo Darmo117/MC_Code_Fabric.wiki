@@ -2,6 +2,7 @@
 - [Tutorials](./Tutorials)
   - [Hello World](./Tutorial:-Hello-World)
   - [Variables](./Tutorial:-Variables)
+  - [Control Structures](./Tutorial:-Control-Structures)
   - [Functions](./Tutorial:-Functions)
   - [Modules](./Tutorial:-Modules)
   - [Command Arguments](./Tutorial:-Command-Arguments)
