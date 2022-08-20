@@ -13,9 +13,18 @@ It is possible to change the visibility of a variable. By default, variables are
 ```pascal
 public var a := 1;
 ```
+In the example above, the variable `a` will be accessible but not editable through in-game commands. For instance, if this line is written in a script named `test.mccode`, you may run `/program get test a` to print the value of `a` in the chat when the script is running.
+
+## Editability
+If you want to edit a variable’s value through commands while a script is running you may use the `editable` keyword:
+```pascal
+public editable var a := 1;
+```
 In the example above, the variable `a` will be accessible and editable through in-game commands. For instance, if this line is written in a script named `test.mccode`, you may run `/program set test a 2` to set the value of `a` to 2 when the script is running.
 
-# Scope
+In order to use the `editable` keyword, the variable must be public and not constant.
+
+## Life-cycle
 Any variable declared within a [control structure](./Tutorial:-Control-Structures) will be deleted when the execution reaches the end of the block.
 
 For instance, in the following code, when the execution reaches the end of the if block, the variable `a` will be deleted and thus not accessible outside of it:
