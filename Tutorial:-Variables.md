@@ -7,11 +7,11 @@ You must always specify an initial value when declaring a variable, i.e. you can
 
 As MC Code is a dynamically typed language, variables may take values of any type at any time.
 
-There are several assignment operators available: `:=`, `+=`, `-=`, `*=`, `/=`, `//=`, `%=` and `^=`. *Notice*: operators other than `:=` are not available for all data types, see the [doc](./User-Documentation:-Types) for more details.
-
 One important aspect of the language is that all assigment operators perform a *copy* of the value before assigning it to the variable.
 
 There exist three types of operators: unary, binary and ternary. *Notice*: operators followed by <sup>†</sup> may have a different meaning or may not be available for some types. The definitions given in the following lists are generic and may vary for some types. See the [doc](./User-Documentation:-Types) for more details
+
+One important aspect of the language is that all assigment operators perform a *copy* of the value before assigning it to the variable.
 
 There are two unary operators:
 - `-a`<sup>†</sup>: opposite of `a`
