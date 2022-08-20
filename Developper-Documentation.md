@@ -1,1 +1,1 @@
-This page is aimed at people wanting to develop extensions to the MC Code language. For the user documentation, see [this page]().
+This page is aimed at people may want to develop extensions to the MC Code language. For the user documentation, see [this page](./User-Documentation).
