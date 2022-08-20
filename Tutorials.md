@@ -6,3 +6,4 @@ List of available tutorials:
 - [Scheduling](./Tutorial:-Scheduling)
 - [Modules](./Tutorial:-Modules)
 - [Command Arguments](./Tutorial:-Command-Arguments)
+- [Error Handling](./Tutorial:-Error-Handling)
