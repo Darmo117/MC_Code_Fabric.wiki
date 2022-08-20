@@ -7,6 +7,7 @@
   - [Scheduling](./Tutorial:-Scheduling)
   - [Modules](./Tutorial:-Modules)
   - [Command Arguments](./Tutorial:-Command-Arguments)
+  - [Error Handling](./Tutorial:-Error-Handling)
 - [Language Documentation](./Language-Documentation)
   - [User Documentation](./User-Documentation)
   - [Developper Documentation](./Developper-Documentation)
