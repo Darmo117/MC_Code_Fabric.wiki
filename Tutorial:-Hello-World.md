@@ -10,11 +10,16 @@ Now that you have a `mccode` directory, you can write your first script. Scripts
 
 Create a file name `my_script.mccode` and put the following code inside it:
 ```py
+# My first script!
 print("@a", "Hello World");
 ```
 That’s it!
 
 The `print` function simply displays a message in the chat. The first parameter must be a valid [player selector](https://minecraft.fandom.com/wiki/Target_selectors) that specifies the players that will see the message (in our example, all players will see it). All remaining parameters constitute the message to display.
+
+All instructions must end with a semi-colon (`;`).
+
+You may write comments by putting the `#` character anywhere on a line. All characters that follow this character until the line ends will be ignored.
 
 # Step #3: Run the program
 Launch Minecraft then load World1.
