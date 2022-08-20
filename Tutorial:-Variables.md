@@ -26,8 +26,8 @@ There are two unary operators:
 - `a // b`<sup>†</sup>: integer division of `a` by `b` (assigment operator: `//=`)
 - `a % b`<sup>†</sup>: remainder of the integer divison of `a` by `b` (assigment operator: `%=`)
 - `a ^ b`<sup>†</sup>: `a` to the power of `b` (assigment operator: `^=`)
-- `a == b`<sup>†</sup>: check whether `a` is equal to `b`
-- `a != b`<sup>†</sup>: check whether `a` is not equal to `b`
+- `a == b`: check whether `a` is equal to `b`
+- `a != b`: check whether `a` is not equal to `b`
 - `a > b`<sup>†</sup>: check whether `a` is greater than `b`
 - `a >= b`<sup>†</sup>: check whether `a` is greater than or equal to `b`
 - `a < b`<sup>†</sup>: check whether `a` is less than `b`
@@ -35,3 +35,9 @@ There are two unary operators:
 - `a in b`<sup>†</sup>: check whether `b` contains `a`
 - `a and b`: check whether both `a` and `b` evaluate to true
 - `a or b`: check whether `a` or `b` or both evaluate to true
+- `a[b]`<sup>†</sup>: return the value of `a` for the key `b`
+
+1 ternary operator:
+- `a[b] <op> c`<sup>†</sup>: assign the value `c` to the key `b` of `a`. `<op>` may be any of the assigment operators defined above.
+
+Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
