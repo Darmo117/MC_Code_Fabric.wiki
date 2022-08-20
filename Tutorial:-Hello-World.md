@@ -3,10 +3,10 @@ The purpose of this page is to give an overview of the basics of this mod, from 
 This tutorial assumes that a world named World1 already exists in the game.
 
 # Step #1: Setup
-In order for scripts to be loadable from the game, you need to create a `mccode_programs` directory within the world’s directory (World1). Any script file from this directory will be loadable from the game.
+In order for scripts to be loadable from the game, you need to create a `mccode` directory within the world’s directory (`saves/World1`). Any script file from this directory will be loadable from the game.
 
 # Step #2: Write a script
-Now that you have a `mccode_programs` directory, you can write your first script. Scripts are written in text files with the `.mccode` extension and placed within the `mccode_programs` directory.
+Now that you have a `mccode` directory, you can write your first script. Scripts are written in text files with the `.mccode` extension and placed within the `mccode` directory.
 
 Create a file name `my_script.mccode` and put the following code inside it:
 ```py
