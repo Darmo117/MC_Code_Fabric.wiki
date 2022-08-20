@@ -1,1 +1,3 @@
-Welcome to the MC_Code_Fabric wiki!
+Welcome to the MC Code wiki!
+
+MC Code is a scripting language usable from within Minecraft itself. MC Code scripts are written inside `.mccode` files then loaded and run through commands from within the game.
