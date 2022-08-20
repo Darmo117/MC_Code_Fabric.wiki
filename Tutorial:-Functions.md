@@ -69,4 +69,6 @@ For instance, when calling `f(1, 2, 3, 4, "a")`, parameter `p1` would be `1`, `p
 
 Vararg parameters are optional. This means that the function above could be called as `f(1, 2)`. In this situation, `p1` and `p2` would have the same values as previously but `p3` would be an empty list as no values were provided.
 
+**Only the last parameter of a function may be a vararg.** Putting `...` after any other parameter will result in a syntax error.
+
 Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
