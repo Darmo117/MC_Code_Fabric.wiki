@@ -1,4 +1,5 @@
 - [Home](.)
-- [Documentation](./Documentation)
+- [Language Documentation](./Language-Documentation)
   - [User Documentation](./User-Documentation)
   - [Developper Documentation](./Developper-Documentation)
+- [Commands](./Commands)
