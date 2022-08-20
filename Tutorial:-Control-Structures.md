@@ -60,6 +60,31 @@ At the start of each iteration, the next value in the variable `values` is assig
 
 This loop can be used to iterate over [lists](./User-Documentation:-Types#list), [sets](./User-Documentation:-Types#set), [maps](./User-Documentation:-Types#map) or [range](./User-Documentation:-Types#range) objects.
 
+## `break` and `continue` statements
+These two statements can only be used inside loops.
+
+The `break` statement is used to exit the loop that contains it.
+```
+for i in [1, 2, 3, 4] do
+  if i == 3 then
+    break;
+  end
+  print("@a", i);
+end
+```
+The code above will print 1 then 2 in the chat then exit when `i` reaches 3, without executing the following `print` function.
+
+The `continue` statement skips to the next loop iteration, ignoring any following statement.
+```
+for i in [1, 2, 3, 4] do
+  if i % 2 == 1 then
+    continue;
+  end
+  print("@a", i);
+end
+```
+The code above will skip the `print` function when `i` is odd and only print 2 and 4 to the chat.
+
 # Wait
 See the [scheduling tutorial](./Tutorial:-Scheduling).
 
