@@ -61,15 +61,7 @@ At the start of each iteration, the next value in the variable `values` is assig
 This loop can be used to iterate over [lists](./User-Documentation:-Types#list), [sets](./User-Documentation:-Types#set), [maps](./User-Documentation:-Types#map) or [range](./User-Documentation:-Types#range) objects.
 
 # Wait
-A wait instruction pauses the script’s execution for a certain amount of time. Its syntax is:
-```
-wait <time>;
-```
-where `<time>` is an expression that evaluates to an integer. It corresponds to the number of ticks the script needs to pause for before resuming execution.
-
-Wait instructions are *not* allowed inside functions and modules.
-
-For more details see the [scheduling tutorial](./Tutorial:-Scheduling).
+See the [scheduling tutorial](./Tutorial:-Scheduling).
 
 # Error handling
 See the dedicated [tutorial page](./Tutorial:-Error-Handling).
