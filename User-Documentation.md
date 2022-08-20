@@ -1,0 +1,1 @@
+This page is aimed at people that want to use the MC Code language in-game. For the developper documentation, see [this page]().
