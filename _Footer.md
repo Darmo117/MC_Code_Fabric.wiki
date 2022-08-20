@@ -1,0 +1,1 @@
+The content of this wiki is available under the same license as the project itself. See the [license file](../blob/master/LICENSE) for the full license text.
