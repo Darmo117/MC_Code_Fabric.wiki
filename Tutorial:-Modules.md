@@ -28,12 +28,30 @@ public function do_things(a, b)
 end
 ```
 
-In order to import `utils.mccode` in `main.mccode` and access its function, we import it by writing the following instruction at the top of `main.mccode`:
+In order to import `utils.mccode` in `main.mccode` and access its function, we put an `import` instruction at the top of `main.mccode` referencing the name of the module to import:
 ```
 import utils;
 ```
-This imports the script file and create a variable called `utils` containing an instance of the module.
+This imports the script file and create a variable called `utils` containing an instance of the module. As a module is an object, in order to access its public functions/variables, we need to use the dot `.` syntax:
+```
+print("@a", utils.do_things(1, 2));
+```
+In this example the `do_things` function of module `utils` is called and its result is printed to the chat.
 
-*A note on performance*: each time a module is imported, a new instance is created.
+**A note on performance**: each time a module is imported, a new instance is created.
+
+## Modules inside sub-folders
+If your module is in a directory, you need to specify the full path to the file in order to import it. For instance, if we want to import the script located at `subfolder/module.mccode`, we would write:
+```
+import subfolder.module;
+```
+The module object will be accessible from a variable named `subfolder_module`: the name of the module variable is simply the module’s path with all `.` replaced by `_`.
+
+## Aliases
+Using the full module name may be annoying in some circumstances. Fortunately, there is a way to specify the name of the generated variable by using the `as` keyword:
+```
+import subfolder.module as sm;
+```
+This will create a `sm` variable instead of `subfolder_module`.
 
 Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
