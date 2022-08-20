@@ -54,4 +54,19 @@ const m := maxi(1, 10);
 ```
 Variable `m` should now contain the value 10.
 
+**Important**: As with assigment operators, values passed as function parameters are copied before being assigned to the parameter variables.
+
+# Varargs: functions with a variable number of parameters
+It is possible to define functions with a variable number of parameters with a special syntax:
+```
+function f(p1, p2, p3...)
+  # ...
+end
+```
+The `...` after parameter `p3` indicates that this parameter is a vararg, i.e. it will collect in a list all remaining values after all previous parameters have been assigned a value.
+
+For instance, when calling `f(1, 2, 3, 4, "a")`, parameter `p1` would be `1`, `p2` would be `2` and `p3` would be a list containing `3`, `4` and `"a"`.
+
+Vararg parameters are optional. This means that the function above could be called as `f(1, 2)`. In this situation, `p1` and `p2` would have the same values as previously but `p3` would be an empty list as no values were provided.
+
 Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
