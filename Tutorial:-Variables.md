@@ -1,5 +1,6 @@
-There are two types of variables: constant and variable. Constant variables are defined using the keyword `const` while normal variables use the keyword `var`:
-```js
+# Declaration
+There are two types of variables: constants and variables. Constants are defined using the keyword `const` and their value cannot be changed once assigned while variables use the keyword `var` and may be re-assigned anytime:
+```pascal
 const a := 1;
 var b := 2;
 ```
@@ -7,6 +8,25 @@ You must always specify an initial value when declaring a variable, i.e. you can
 
 As MC Code is a dynamically typed language, variables may take values of any type at any time.
 
+## Visibility
+It is possible to change the visibility of a variable. By default, variables are only accessible from within the script but it is possible to render them accessible through commands by using the keyword `public`:
+```pascal
+public var a := 1;
+```
+In the example above, the variable `a` will be accessible and editable through in-game commands. For instance, if this line is written in a script named `test.mccode`, you may run `/program set test a 2` to set the value of `a` to 2 when the script is running.
+
+# Scope
+Any variable declared within a [control structure](./Tutorial:-Control-Structures) will be deleted when the execution reaches the end of the block.
+
+For instance, in the following code, when the execution reaches the end of the if block, the variable `a` will be deleted and thus not accessible outside of it:
+```pascal
+if cond then
+  var a := 1;
+  print("@a", a);
+end
+```
+
+# Operators
 One important aspect of the language is that all assigment operators perform a *copy* of the value before assigning it to the variable.
 
 There exist three types of operators: unary, binary and ternary. *Notice*: operators followed by <sup>†</sup> may have a different meaning or may not be available for some types. The definitions given in the following lists are generic and may vary for some types. See the [doc](./User-Documentation:-Types) for more details
