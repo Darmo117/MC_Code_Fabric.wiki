@@ -1,7 +1,7 @@
 A function is a set of instructions that may take parameters and return a value.
 
 # Declaring a function
-***Notice**: functions can <u>only</u> be declared in the top scope, i.e. you cannot define functions inside control structures or other functions.*
+***Notice**: functions can <u>only</u> be declared in the global scope, i.e. you cannot define functions inside control structures or other functions.*
 
 Functions are defined as follows:
 ```
