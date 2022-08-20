@@ -53,3 +53,5 @@ For instance, we can call the function we defined above to get the maximum betwe
 const maxi := max(1, 10);
 ```
 Variable `maxi` should now contain the value 10.
+
+Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
