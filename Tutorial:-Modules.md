@@ -1,4 +1,4 @@
-Modules are a way to reuse code easily. They are normal script files that are imported in other scripts.
+Modules are a way to reuse code easily. They are normal script files that can be imported from other scripts.
 
 # Definition
 As said above, a module is a regular script file with some restrictions:
