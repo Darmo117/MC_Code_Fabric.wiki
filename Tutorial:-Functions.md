@@ -1,4 +1,4 @@
-In this tutorial you will learn how to write and use functions. This tutorial assumes you have basic knowledge of programming such as what are variables, functions and control structures.
+In this tutorial you will learn how to write and use functions.
 
 # Declaring a function
 ***Notice**: functions can <u>only</u> be declared in the top scope, i.e. you cannot define functions inside control structures or other functions.*
