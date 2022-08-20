@@ -13,7 +13,7 @@ public function f(a, b)
   return a + b;
 end
 ```
-In order for the module’s public variables to be editable from the script that imported it, they need the `editable` keyword:
+In order for the module’s public variables to be [editable](./Tutorial:-Variables#editability) from the script that imported it, they need the `editable` keyword:
 ```
 public var v1 := 1;
 public editable var v2 := 2;
