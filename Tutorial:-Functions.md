@@ -13,35 +13,35 @@ where `name` is the function’s name. Functions can take any number of paramete
 
 As an example, we will write a function that returns the maximum value between its two parameters. Its signature would be something like:
 ```
-function max(a, b)
+function maxi(a, b)
   # ...
 end
 ```
 We need to define a variable that will contain the highest value between a and b:
 ```
-var maxi := null; # Variables must always be initialized when declared.
+var m := null; # Variables must always be initialized when declared.
 if a >= b then
-  maxi := a;
+  m := a;
 else
-  maxi := b;
+  m := b;
 end
 ```
 We then need to return the value:
 ```
-return maxi;
+return m;
 ```
 And we’re done!
 
 Here is the full code:
 ```
-function max(a, b)
-  var maxi := null;
+function maxi(a, b)
+  var m := null;
   if a >= b then
-    maxi := a;
+    m := a;
   else
-    maxi := b;
+    m := b;
   end
-  return maxi;
+  return m;
 end
 ```
 
@@ -50,8 +50,8 @@ Calling a function is similar to most languages: simply write the function’s n
 
 For instance, we can call the function we defined above to get the maximum between 1 and 10 as follows:
 ```
-const maxi := max(1, 10);
+const m := maxi(1, 10);
 ```
-Variable `maxi` should now contain the value 10.
+Variable `m` should now contain the value 10.
 
 Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
