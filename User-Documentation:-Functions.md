@@ -38,7 +38,7 @@ Returns the angle θ from the conversion of rectangular coordinates (x, y) to po
 # `cbrt`
 **Signature**: `cbrt(float x) -> float`
 
-Returns the cube root of the given value ∛(x).
+Returns the cube root ∛(x) of the given value.
 - `x`: A number.
 - Returns: The cube root of the number.
 
@@ -51,7 +51,7 @@ Returns the smallest `int that is greater than or equal to the argument and is e
 # `console_log`
 **Signature**: `console_log(any... message)`
 
-Prints values to the server console.
+Prints values to the server console. The values are printed with a single space character between each.
 - `message`: The values to print.
 
 # `cos`
@@ -70,7 +70,7 @@ Raises an error with the given value.
 # `escape`
 **Signature**: `escape(string s) -> string`
 
-Escapes a string by inserting a `\` character before any special character (`"`, `\` or `\n`) and surrounding the whole string with quotes (`"`).
+Escapes a string by inserting a `\` character before any special character (`"`, `\` or `\n`) and surrounding the whole string with quotes (`"`). See [`unescape`](#unescape) function for the reverse operation.
 - `s`: The string to escape.
 - Returns: The escaped string.
 
@@ -88,18 +88,18 @@ Returns the largest [int](./User-Documentation:-Types#int) that is less than or 
 - `x`: A number.
 
 # `format_block`
-**Signature**: `format_block(any block, map? state, map? tags) -> string`
+**Signature**: `format_block(block|string block, map? state, map? tags) -> string`
 
 Converts the given block-related objects into a string that can be used in commands.
-- `block`: A block ID or block instance.
+- `block`: A [block](./User-Documentation:-Types#block) object or block ID.
 - `state`: A [map](./User-Documentation:-Types#map) object to serve as the blockstate. May be null.
 - `tags`: A [map](./User-Documentation:-Types#map) object to serve as the tags. May be null.
 
 # `format_item`
-**Signature**: `format_item(any item, map? tags) -> string`
+**Signature**: `format_item(item|string item, map? tags) -> string`
 
 Converts the given item-related objects into a string that can be used in commands.
-- `item`: An item ID.
+- `item`: An [item](./User-Documentation:-Types#item) object or item ID.
 - `tags`: A [map](./User-Documentation:-Types#map) object to serve as the tags. May be null.
 
 # `hypot`
@@ -158,7 +158,7 @@ Returns the minimum value of an iterable object. Will throw an error if the obje
 - Returns: The element that has the lowest value according to its natural ordering operator.
 
 # `pos`
-**Signature**: `pos(any x, any y, any z) -> pos`
+**Signature**: `pos(float|int|string x, float|int|string y, float|int|string z) -> pos`
 
 Creates a [pos](./User-Documentation:-Types#pos) object. Each component can be either a number ([int](./User-Documentation:-Types#int)/[float](./User-Documentation:-Types#float)) or a [string](./User-Documentation:-Types#string) representing a relative component (`"~"`, `"~1"`, `"^"`, `"^-1"`, etc.).
 - `x`: X component.
@@ -197,10 +197,10 @@ Returns a [range](./User-Documentation:-Types#range) object. Meant to be used pr
 - `step`: The increment step. May be negative.
 
 # `reversed`
-**Signature**: `reversed(any o) -> any`
+**Signature**: `reversed(list|string o) -> any`
 
 Reverses the order of the given ordered iterable object. Returns a new object of the same type as the argument.
-- `o`: An ordered iterable object (`list or `string).
+- `o`: An ordered iterable object ([list](./User-Documentation:-Types#list) or [string](./User-Documentation:-Types#string)).
 - Returns: A new object containing all elements of the arguments in reverse order.
 
 # `round`
@@ -213,6 +213,85 @@ Returns the [int](./User-Documentation:-Types#int) closest to the given value.
 # `say`
 **Signature**: `say(string targets, string message)`
 
-Prints a value in the chat after replacing any entity selector by the appropriate value. Behavior is similar to `/say` command.
+Prints a value in the chat after replacing any entity selector by the appropriate value. Behavior is similar to [`/say`](https://minecraft.fandom.com/wiki/Commands/say) command.
 - `targets`: An [entity selector](https://minecraft.fandom.com/wiki/Target_selectors) that targets the players to send the message to.
 - `message`: The string to format and print.
+
+# `set_random_seed`
+**Signature**: `set_random_seed(int seed)`
+
+Sets the seed of the random number generator of the current script/module. **Important: Seed will be lost if the world is unloaded while the script is running and may thus cause unexpected behavior. As such, *it is strongly discouraged to rely on this function outside of debugging purposes***.
+- `seed`: The new seed of the random number generator.
+
+# `sin`
+**Signature**: `sin(float a) -> float`
+
+Returns the sine of the given angle.
+- `a`: An angle in radians.
+- Returns: The sine of the given angle.
+
+# `sorted`
+**Signature**: `sorted(list|set|string o, boolean reversed) -> list|string`
+
+Sorts the given iterable object. Returns a new object.
+- `o`: An iterable object ([list](./User-Documentation:-Types#list), [set](./User-Documentation:-Types#set) or [string](./User-Documentation:-Types#string)) to be sorted.
+- `reversed`: If true, values will be sorted in reverse order, otherwise natural order will be used.
+- Returns: A new [list](./User-Documentation:-Types#list) or [string](./User-Documentation:-Types#string) containing all elements of the arguments sorted in natural or reverse order.
+
+# `sqrt`
+**Signature**: `sqrt(float x) -> float`
+
+Returns the square root √(x) of the given value.
+- `x`: A number.
+- Return: The square root of the number.
+
+# `tan`
+**Signature**: `tan(float a) -> float`
+
+Returns the tangent of the given angle.
+- `a`: An angle in radians.
+- Returns: The tangent of the given angle.
+
+# `tell`
+**Signature**: `tell(string targets, any? message)`
+
+Prints text into the chat, formatted from the given object interpreted as a JSON-like value. Behavior is similar to [`/tellraw`](https://minecraft.fandom.com/wiki/Commands/tellraw) command.
+- `targets`: An [entity selector](https://minecraft.fandom.com/wiki/Target_selectors) that targets the players to send the message to.
+- `message`: A value that will be interpreted as JSON data. May be null.
+
+# `to_degrees`
+**Signature**: `to_degrees(float radians) -> float`
+
+Converts the given angle from radians to degrees. The conversion from radians to degrees is generally inexact; users should not expect `cos(to_radians(90))` to exactly equal 0.
+- `radians`: An angle in radians.
+- Returns: The angle in degrees.
+
+# `to_json_string`
+**Signature**: `to_json_string(any? v) -> string`
+
+Converts a value into a JSON string.
+- `v`: The value to serialize. May be null.
+- Returns: The JSON representation of the given value.
+
+# `to_radians`
+**Signature**: `to_radians(float degrees) -> float`
+
+Converts the given angle from degrees to radians. The conversion from degrees to radians is generally inexact.
+- `degrees`: An angle in degrees.
+- Returns: The angle in radians.
+
+# `to_relative_pos`
+**Signature**: `to_relative_pos(any pos, string? x_prefix, string? y_prefix, string? z_prefix) -> pos`
+
+Converts an absolute [position](./User-Documentation:-Types#pos) into a relative position.
+- `pos`: The absolute position to make relative. May be any object that can be converted to a [pos](./User-Documentation:-Types#pos) object by [`to_pos`](#to_pos) function.
+- `x_prefix`: The prefix to apply to the x coordinate. May be null.
+- `y_prefix`: The prefix to apply to the y coordinate. May be null.
+- `z_prefix`: The prefix to apply to the z coordinate. May be null.
+- Returns: A new [pos](./User-Documentation:-Types#pos) object.
+
+# `unescape`
+**Signature**: `unescape(string s) -> string`
+
+Unescapes a string by removing any `\` character before a special character (`"`, `\` or `\n`) and removing the surrounding quotes (`"`). See [`escape`](#escape) function for the reverse operation.
+- `s`: The string to unescape.
