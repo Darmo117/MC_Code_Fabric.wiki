@@ -343,6 +343,20 @@ Converts an absolute [position](./User-Documentation:-Types#pos) into a relative
 - `z_prefix`: The prefix to apply to the z coordinate. May be null.
 - Returns: A new [pos](./User-Documentation:-Types#pos) object.
 
+# `to_set`
+**Signature**: `to_set(any o) -> set`
+
+Converts an iterable object into a [set](./User-Documentation:-Types#set). If the argument is a [map](./User-Documentation:-Types#map) object, the resulting [set](./User-Documentation:-Types#set) will contain its keys.
+- `o`: The object to convert.
+- Returns: A new [set](./User-Documentation:-Types#set) object containing all elements of `o`.
+
+# `to_string`
+**Signature**: `to_string(any? o) -> string`
+
+Returns the string representation of an object.
+- `o`: The object to convert.
+- Returns: The representation of the object.
+
 # `unescape`
 **Signature**: `unescape(string s) -> string`
 
