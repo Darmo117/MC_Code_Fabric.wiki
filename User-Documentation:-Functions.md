@@ -160,7 +160,7 @@ Returns the minimum value of an iterable object. Will throw an error if the obje
 # `pos`
 **Signature**: `pos(float|int|string x, float|int|string y, float|int|string z) -> pos`
 
-Creates a [pos](./User-Documentation:-Types#pos) object. Each component can be either a number ([int](./User-Documentation:-Types#int)/[float](./User-Documentation:-Types#float)) or a [string](./User-Documentation:-Types#string) representing a relative component (`"~"`, `"~1"`, `"^"`, `"^-1"`, etc.).
+Creates a [pos](./User-Documentation:-Types#pos) object. It is equivalent as calling `to_pos([x, y, z])`. For more info about the accepted values, see the [to_pos](#to_pos) function.
 - `x`: X component.
 - `y`: Y component.
 - `z`: Z component.
@@ -259,6 +259,19 @@ Prints text into the chat, formatted from the given object interpreted as a JSON
 - `targets`: An [entity selector](https://minecraft.fandom.com/wiki/Target_selectors) that targets the players to send the message to.
 - `message`: A value that will be interpreted as JSON data. May be null.
 
+# `to_block`
+**Signature**: `to_block(string id) -> block`
+
+Returns the [block](./User-Documentation:-Types#block) object that corresponds to the given ID. An error will be raised if the ID does not exist.
+- `id`: The ID of the block.
+- Returns: The block corresponding to the ID.
+
+# `to_boolean`
+**Signature**: `to_boolean(any o) -> boolean`
+
+Converts an object to a [boolean](./User-Documentation:-Types#boolean) value.
+- `o`: The object to convert.
+
 # `to_degrees`
 **Signature**: `to_degrees(float radians) -> float`
 
@@ -266,12 +279,52 @@ Converts the given angle from radians to degrees. The conversion from radians to
 - `radians`: An angle in radians.
 - Returns: The angle in degrees.
 
+# `to_float`
+**Signature**: `to_float(any o) -> float`
+
+Converts an object to a [float](./User-Documentation:-Types#float) value.
+- `o`: The object to convert.
+
+# `to_int`
+**Signature**: `to_int(any o) -> int`
+
+Converts an object to an [int](./User-Documentation:-Types#int) value.
+- `o`: The object to convert.
+
+# `to_item`
+**Signature**: `to_item(string|block o) -> item`
+
+Returns the [item](./User-Documentation:-Types#item) object that corresponds to the given [block](./User-Documentation:-Types#block) object or ID. An error will be raised if the ID does not exist or the block does not have an item.
+- `id`: The ID of the item or the block object to get the item of.
+- Returns: The item corresponding to the given ID or block.
+
 # `to_json_string`
 **Signature**: `to_json_string(any? v) -> string`
 
 Converts a value into a JSON string.
 - `v`: The value to serialize. May be null.
 - Returns: The JSON representation of the given value.
+
+# `to_list`
+**Signature**: `to_list(any o) -> list`
+
+Converts any iterable value (except for [maps](./User-Documentation:-Types#map)) to a [list](./User-Documentation:-Types#list) object.
+- `o`: The object to convert.
+- Returns: A new [list](./User-Documentation:-Types#list) object containing all elements of `o`.
+
+# `to_map`
+**Signature**: `to_map(any o) -> map`
+
+Converts any object to a [map](./User-Documentation:-Types#map) object. If the argument is already a [map](./User-Documentation:-Types#map) object, a copy will be returned. For any other value that is not a number or boolean, the resulting map will contain an entry for each of the object’s properties.
+- `o`: The object to convert.
+- Returns: A new [map](./User-Documentation:-Types#map) object containing all properties of `o`.
+
+# `to_pos`
+**Signature**: `to_pos(pos|list|map o) -> pos`
+
+Converts an object to a [pos](./User-Documentation:-Types#pos) object.
+- `o`: The object to convert. Must be either a list containing three values or a map with three entries with keys `"x"`, `"y"` and `"z"`. Each component can be either a number ([int](./User-Documentation:-Types#int)/[float](./User-Documentation:-Types#float)) or a [string](./User-Documentation:-Types#string) representing a relative component (`"~"`, `"~1"`, `"^"`, `"^-1"`, etc.).
+- Returns: A new [pos](./User-Documentation:-Types#pos) object.
 
 # `to_radians`
 **Signature**: `to_radians(float degrees) -> float`
