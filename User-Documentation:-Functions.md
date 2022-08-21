@@ -169,7 +169,7 @@ Creates a [pos](./User-Documentation:-Types#pos) object. Each component can be e
 **Signature**: `print(string targets, any... message)`
 
 Prints a value in the chat. The values after the first argument are printed with a single space character between each.
-- `targets`: An entity selector that targets the players to send the message to.
+- `targets`: An [entity selector](https://minecraft.fandom.com/wiki/Target_selectors) that targets the players to send the message to.
 - `message`: The values to print.
 
 # `random_float`
@@ -181,9 +181,38 @@ Returns a random [float](./User-Documentation:-Types#float) in the given range. 
 - Returns: A random [float](./User-Documentation:-Types#float) value in [a, b[.
 
 # `random_int`
-**Signature**: `random_float(float a, float b) -> float`
+**Signature**: `random_int(float a, float b) -> float`
 
 Returns a random [int](./User-Documentation:-Types#int) in the given range. Bounds may not be outside of range [-2147483647, 2147483647]. RNG seed may be set by [set_random_seed](#set_random_seed) function.
 - `a`: The lowest possible value (included).
 - `b`: The highest possible value (excluded).
 - Returns: A random [int](./User-Documentation:-Types#int) value in [a, b[.
+
+# `range`
+**Signature**: `range(int start, int end, int step) -> range`
+
+Returns a [range](./User-Documentation:-Types#range) object. Meant to be used primarily in for-loop statements. Range objects are reusable. The shortcut syntax `start:end:step` can also be used.
+- `start`: The first value.
+- `end`: The last value.
+- `step`: The increment step. May be negative.
+
+# `reversed`
+**Signature**: `reversed(any o) -> any`
+
+Reverses the order of the given ordered iterable object. Returns a new object of the same type as the argument.
+- `o`: An ordered iterable object (`list or `string).
+- Returns: A new object containing all elements of the arguments in reverse order.
+
+# `round`
+**Signature**: `round(float x) -> int`
+
+Returns the [int](./User-Documentation:-Types#int) closest to the given value.
+- `x`: The number to be rounded.
+- Returns: The closest [int](./User-Documentation:-Types#int) to the argument.
+
+# `say`
+**Signature**: `say(string targets, string message)`
+
+Prints a value in the chat after replacing any entity selector by the appropriate value. Behavior is similar to `/say` command.
+- `targets`: An [entity selector](https://minecraft.fandom.com/wiki/Target_selectors) that targets the players to send the message to.
+- `message`: The string to format and print.
