@@ -10,5 +10,7 @@
   - [Error Handling](./Tutorial:-Error-Handling)
 - [Language Documentation](./Language-Documentation)
   - [User Documentation](./User-Documentation)
+    - [Types](./User-Documentation:-Types)
+    - [Functions](./User-Documentation:-Functions)
   - [Developper Documentation](./Developper-Documentation)
 - [Commands](./Commands)
