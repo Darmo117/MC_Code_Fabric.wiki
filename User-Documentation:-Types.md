@@ -137,7 +137,7 @@ When evaluated as a [`boolean`](#boolean), an empty list yields `false` while no
 Items can be accessed/updated through the `[]` syntax: `l[i];` will return the value at index `i`, `l[i] := x;` will set the value at index `i`.
 If index `i` does not exist, an error will be raised.
 
-Items may be deleted by using the `del` keyword: `del l[i];` will delete the value at index `i` in list `l` and shift all elements at its right towards the left.
+Items may be deleted by using the `del` keyword: `del l[i];` will delete the value at index `i` from list `l` and shift all elements at its right towards the left.
 If index `i` does not exist, an error will be raised.
 
 ## Properties
@@ -216,7 +216,7 @@ When evaluated as a [`boolean`](#boolean), an empty map yields `false` while non
 Items can be accessed/updated through the `[]` syntax: `m[k];` will return the value for key `k`, `m[k] := x;` will set the value for key `k`.
 If key `k` does not exist when querying, an error will be raised; it will be created if updating.
 
-Entries may be deleted by using the `del` keyword: `del m[k];` will delete the value for key `k` in map `m`.
+Entries may be deleted by using the `del` keyword: `del m[k];` will delete the value for key `k` from map `m`.
 If key `k` does not exist, an error will be raised.
 
 ## Properties
