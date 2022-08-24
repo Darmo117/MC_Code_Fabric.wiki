@@ -2,7 +2,7 @@ This page lists all currently available builtin functions.
 
 The functions’ signatures feature the following special characters:
 - `?` after the type: The parameter/return value may be null.
-- `...` after the type: The parameter is a [vararg](./Tutorial:-Functions#varargs-functions-with-a-variable-number-of-parameters).
+- `...` after the parameter name: The parameter is a [vararg](./Tutorial:-Functions#varargs-functions-with-a-variable-number-of-parameters).
 - `->`: Indicates the return type. A function with no specified return type always returns `null`. It is roughly equivalent to `void` in C-like languages.
 
 # `abs`
@@ -54,7 +54,7 @@ Returns the smallest `int that is greater than or equal to the argument and is e
 - `x`: A number.
 
 # `console_log`
-**Signature**: `console_log(any... message)`
+**Signature**: `console_log(any message...)`
 
 Prints values to the server console. The values are printed with a single space character between each.
 - `message`: The values to print.
@@ -171,7 +171,7 @@ Creates a [pos](./User-Documentation:-Types#pos) object. It is equivalent as cal
 - `z`: Z component.
 
 # `print`
-**Signature**: `print(string targets, any... message)`
+**Signature**: `print(string targets, any message...)`
 
 Prints a value in the chat. The values after the first argument are printed with a single space character between each.
 - `targets`: An [entity selector](https://minecraft.fandom.com/wiki/Target_selectors) that targets the players to send the message to.
