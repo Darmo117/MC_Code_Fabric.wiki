@@ -134,6 +134,12 @@ A list is an ordered sequence of values.
 Lists can be iterated over in `for` loops and are accepted by the [`len`](./User-Documention:-Functions#len) function.
 When evaluated as a [`boolean`](#boolean), an empty list yields `false` while non-empty lists yield `true`.
 
+Items can be accessed/updated through the `[]` syntax: `l[i];` will return the value at index `i`, `l[i] := x;` will set the value at index `i`.
+If index `i` does not exist, an error will be raised.
+
+Items may be deleted by using the `del` keyword: `del l[i];` will delete the value at index `i` in list `l` and shift all elements at its right towards the left.
+If index `i` does not exist, an error will be raised.
+
 ## Properties
 
 None
@@ -206,6 +212,12 @@ A map is a data structure that contains key-value pairs where keys cannot appear
 Maps can be iterated over in `for` loops and are accepted by the [`len`](./User-Documention:-Functions#len) function.
 `for` loops will iterate over the keys.
 When evaluated as a [`boolean`](#boolean), an empty map yields `false` while non-empty maps yield `true`.
+
+Items can be accessed/updated through the `[]` syntax: `m[k];` will return the value for key `k`, `m[k] := x;` will set the value for key `k`.
+If key `k` does not exist when querying, an error will be raised; it will be created if updating.
+
+Entries may be deleted by using the `del` keyword: `del m[k];` will delete the value for key `k` in map `m`.
+If key `k` does not exist, an error will be raised.
 
 ## Properties
 
@@ -473,6 +485,11 @@ Strings can be iterated over in `for` loops.
 The [`len`](./User-Documention:-Functions#len) function returns the number
 of [Unicode code units](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Character.html#unicode).
 When evaluated as a [`boolean`](#boolean), an empty string yields `false` while non-empty strings yield `true`.
+
+Characters can be accessed through the `[]` syntax: `l[i];` will return the character at index `i`.
+If index `i` does not exist, an error will be raised.
+
+As strings are immutable, characters cannot be replaced nor deleted.
 
 ## Properties
 
