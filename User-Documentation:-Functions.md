@@ -1,7 +1,7 @@
 This page lists all currently available builtin functions.
 
 The functions’ signatures feature the following special characters:
-- `?` after the type: The parameters/return value may be null.
+- `?` after the type: The parameter/return value may be null.
 - `...` after the type: The parameter is a [vararg](./Tutorial:-Functions#varargs-functions-with-a-variable-number-of-parameters).
 - `->`: Indicates the return type. A function with no specified return type always returns `null`. It is roughly equivalent to `void` in C-like languages.
 
