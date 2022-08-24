@@ -2,7 +2,7 @@ This page lists all currently available data types with their properties and met
 For operators, see the [dedicated page](./User-Documentation:-Operators).
 
 The properties’ types and methods’ signatures feature the following special characters:
-- `?` after the type: The parameters/return value may be null.
+- `?` after the type: The property/parameter/return value may be null.
 - `...` after the type: The parameter is a [vararg](./Tutorial:-Functions#varargs-functions-with-a-variable-number-of-parameters).
 - `->`: Indicates the return type. A method with no specified return type always returns [`null`](#null). It is roughly equivalent to `void` in C-like languages.
 
