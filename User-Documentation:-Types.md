@@ -134,11 +134,24 @@ A list is an ordered sequence of values.
 Lists can be iterated over in `for` loops and are accepted by the [`len`](./User-Documention:-Functions#len) function.
 When evaluated as a [`boolean`](#boolean), an empty list yields `false` while non-empty lists yield `true`.
 
-Items can be accessed/updated through the `[]` syntax: `l[i];` will return the value at index `i`, `l[i] := x;` will set the value at index `i`.
+Items can be accessed/updated through the `[]` syntax: `l[i];` will return the value at index `i`, `l[i] := x;` will set the value at index `i`. Indices may be negative, from -1 for the last item to `-len(l)` for the first item.
 If index `i` does not exist, an error will be raised.
+Several items can be accessed/updated at the same time by passing a [range](#range) object instead of a single [int](#int):
+```
+const l := [1, 2, 3, 4];
+print("@a", l[0:2] == [1, 2]); # prints true
+l[0:2] := [6, 7]; # replaces the first two elements with the ones of the right list
+print("@a", l == [6, 7, 3, 4]); # prints true
+```
 
 Items may be deleted by using the `del` keyword: `del l[i];` will delete the value at index `i` from list `l` and shift all elements at its right towards the left.
 If index `i` does not exist, an error will be raised.
+Several items may be deleted at the same time by passing a [range](#range) object instead of a single [int](#int):
+```
+const l := [1, 2, 3, 4];
+del l[0:2]; # deletes the first two elements
+print("@a", l == [3, 4]); # prints true
+```
 
 ## Properties
 
@@ -486,8 +499,13 @@ The [`len`](./User-Documention:-Functions#len) function returns the number
 of [Unicode code units](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Character.html#unicode).
 When evaluated as a [`boolean`](#boolean), an empty string yields `false` while non-empty strings yield `true`.
 
-Characters can be accessed through the `[]` syntax: `l[i];` will return the character at index `i`.
-If index `i` does not exist, an error will be raised.
+Characters can be accessed through the `[]` syntax: `s[i];` will return the character at index `i`.
+If index `i` does not exist, an error will be raised. Indices may be negative, from -1 for the last character to `-len(s)` for the first character.
+Several characters can be accessed at the same time by passing a [range](#range) object instead of a single [int](#int):
+```
+const s := "abcd";
+print("@a", s[0:2] == "ab"); # prints true
+```
 
 As strings are immutable, characters cannot be replaced nor deleted.
 
