@@ -11,6 +11,7 @@
 - [Language Documentation](./Language-Documentation)
   - [User Documentation](./User-Documentation)
     - [Types](./User-Documentation:-Types)
+    - [Operators](./User-Documentation:-Operators)
     - [Functions](./User-Documentation:-Functions)
   - [Developper Documentation](./Developper-Documentation)
 - [Commands](./Commands)
