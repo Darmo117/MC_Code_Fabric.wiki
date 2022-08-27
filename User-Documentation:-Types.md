@@ -469,22 +469,62 @@ None
     </td>
   </tr>
   <tr>
-    <td id="set.union"><code>union(set s) -> set</code></td>
+    <td id="set.is_disjoint"><code>is_disjoint(set other) -> boolean</code></td>
     <td>
-      Returns the union of values of two set objects. Alias of `+` operator. Does not modify the `et objects it is applied to.
+      Checks whether this set and the provided one have no elements in common.
       <ul>
-        <li><code>s</code>: The set perform the union with.</li>
-        <li>Returns: A new set containing the values of both set objects.</li>
+        <li><code>other</code>: A set.</li>
+        <li>Returns: True if both sets share no elements, false if they have at least one in common.</li>
       </ul>
     </td>
   </tr>
   <tr>
-    <td id="set.intersection"><code>intersection(set s) -> set</code></td>
+    <td id="set.union"><code>union(set other)</code></td>
     <td>
-      Returns the intersection of values of two set objects. Does not modify the set objects it is applied to.
+      Performs the union of values of two set objects, i.e. adds all values of the provided set into this one.
+      Modifies the set.<br>
+      This is strictly equivalent to <code>this |= other;</code>.<br>
+      All elements of the provided set will be copied before being inserted.
       <ul>
-        <li><code>value</code>: The set to perform the intersection with.</li>
-        <li>Returns: A new set containing only the values present in both set objects.</li>
+        <li><code>other</code>: The set perform the union with.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td id="set.intersection"><code>intersection(set other)</code></td>
+    <td>
+      Performs the intersection of values of two set objects,
+      i.e. removes all values from this set that are not contained in the provided set.
+      Modifies the set.<br>
+      This is strictly equivalent to <code>this &= other;</code>.
+      <ul>
+        <li><code>other</code>: The set to perform the intersection with.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td id="set.difference"><code>difference(set other)</code></td>
+    <td>
+      Performs the difference of values of two set objects,
+      i.e. removes all values from this set that are contained in the provided set.
+      Modifies the set.<br>
+      This is strictly equivalent to <code>this -= other;</code>.
+      <ul>
+        <li><code>other</code>: The set to perform the difference with.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td id="set.symmetric_difference"><code>symmetric_difference(set other)</code></td>
+    <td>
+      Performs the symetric difference of values of two set objects,
+      i.e. retains all values that are contained in both this set and the provided one.
+      Modifies the set.<br>
+      This is strictly equivalent to <code>this ^= other;</code> or <code>this := (this | other) - (this & other);</code>
+      (note: the latter may be less memory efficient as intermediate copies of this set may be made).<br>
+      All elements of the provided set will be copied before being inserted.
+      <ul>
+        <li><code>other</code>: The set to perform the symmetric difference with.</li>
       </ul>
     </td>
   </tr>
