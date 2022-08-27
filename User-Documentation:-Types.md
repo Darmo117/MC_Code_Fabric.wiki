@@ -166,31 +166,42 @@ None
   </tr>
   <tr>
     <td id="list.clear"><code>clear()</code></td>
-    <td>Removes all values from a list. Modifies the list.</td>
+    <td>Removes all values from this list.</td>
   </tr>
   <tr>
     <td id="list.add"><code>add(any? value)</code></td>
     <td>
-      Adds a value at the end of a list. Modifies the list.
+      Adds a value at the end of this list.
       <ul>
-        <li><code>value</code>: The value to add to the list.</li>
+        <li><code>value</code>: The value to add to this list.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td id="list.insert"><code>insert(int index, any? value)</code></td>
     <td>
-      Adds a value at the specified index of a list. Modifies the list.
+      Adds a value at the specified index of this list.
       <ul>
         <li><code>index</code>: Index at which to insert the value.</li>
-        <li><code>value</code>: The value to add to the list.</li>
+        <li><code>value</code>: The value to add to this list.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td id="list.extend"><code>extend(list other)</code></td>
+    <td>
+      Appends the values of the given list to the end of this one. Modifies this list.<br>
+      This is strictly equivalent to <code>this += other;</code>.<br>
+      All elements of the provided list will be copied before being inserted.
+      <ul>
+        <li><code>other</code>: The list to append.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td id="list.count"><code>count(any? value) -> int</code></td>
     <td>
-      Counts the number of times the given value occurs in a list.
+      Counts the number of times the given value occurs in this list.
       <ul>
         <li><code>value</code>: The value to count the occurences of.</li>
         <li>Returns: The number of occurences of the value.</li>
@@ -200,7 +211,8 @@ None
   <tr>
     <td id="list.index"><code>index(any? value) -> int</code></td>
     <td>
-      Returns the index of the first occurence of the given value in a list. Returns -1 if the value is not present in the list.
+      Returns the index of the first occurence of the given value in this list.
+      Returns -1 if the value is not present in this list.
       <ul>
         <li><code>value</code>: The value to get the index of.</li>
         <li>Returns: The index of the first occurence or -1 if the value was not found.</li>
@@ -210,9 +222,9 @@ None
   <tr>
     <td id="list.sort"><code>sort(boolean reversed)</code></td>
     <td>
-      Sorts a list using natural ordering of its elements. Modifies the list.
+      Sorts this list using natural ordering of its elements.
       <ul>
-        <li><code>reversed</code>: If true the list will be sorted in reverse order.</li>
+        <li><code>reversed</code>: If true this list will be sorted in reverse order.</li>
       </ul>
     </td>
   </tr>
@@ -261,7 +273,20 @@ If key `k` does not exist, an error will be raised.
   </tr>
   <tr>
     <td id="map.clear"><code>clear()</code></td>
-    <td>Removes all values from a map. Modifies the map.</td>
+    <td>Removes all values from this map.</td>
+  </tr>
+  <tr>
+    <td id="list.extend"><code>extend(list other)</code></td>
+    <td>
+      Adds all the entries of the given map into this one. Modifies this map.<br>
+      If this map already contains an entry for a key of the argument map, 
+      its value will be replaced by the one from the latter.<br>
+      This is strictly equivalent to <code>this += other;</code>.<br>
+      All values of the provided `map will be copied before being inserted.
+      <ul>
+        <li><code>other</code>: The list to append.</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -457,14 +482,14 @@ None
   </tr>
   <tr>
     <td id="set.clear"><code>clear()</code></td>
-    <td>Removes all values from a set. Modifies the set.</td>
+    <td>Removes all values from this set. Modifies this set.</td>
   </tr>
   <tr>
     <td id="set.add"><code>add(any? value)</code></td>
     <td>
-      Adds a value to a set. Modifies the set.
+      Adds a value to a set. Modifies this set.
       <ul>
-        <li><code>value</code>: The value to add to the set.</li>
+        <li><code>value</code>: The value to add to this set.</li>
       </ul>
     </td>
   </tr>
@@ -482,7 +507,7 @@ None
     <td id="set.union"><code>union(set other)</code></td>
     <td>
       Performs the union of values of two set objects, i.e. adds all values of the provided set into this one.
-      Modifies the set.<br>
+      Modifies this set.<br>
       This is strictly equivalent to <code>this |= other;</code>.<br>
       All elements of the provided set will be copied before being inserted.
       <ul>
@@ -495,7 +520,7 @@ None
     <td>
       Performs the intersection of values of two set objects,
       i.e. removes all values from this set that are not contained in the provided set.
-      Modifies the set.<br>
+      Modifies this set.<br>
       This is strictly equivalent to <code>this &= other;</code>.
       <ul>
         <li><code>other</code>: The set to perform the intersection with.</li>
@@ -507,7 +532,7 @@ None
     <td>
       Performs the difference of values of two set objects,
       i.e. removes all values from this set that are contained in the provided set.
-      Modifies the set.<br>
+      Modifies this set.<br>
       This is strictly equivalent to <code>this -= other;</code>.
       <ul>
         <li><code>other</code>: The set to perform the difference with.</li>
@@ -519,7 +544,7 @@ None
     <td>
       Performs the symetric difference of values of two set objects,
       i.e. retains all values that are contained in both this set and the provided one.
-      Modifies the set.<br>
+      Modifies this set.<br>
       This is strictly equivalent to <code>this ^= other;</code> or <code>this := (this | other) - (this & other);</code>
       (note: the latter may be less memory efficient as intermediate copies of this set may be made).<br>
       All elements of the provided set will be copied before being inserted.
