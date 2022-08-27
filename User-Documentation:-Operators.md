@@ -39,7 +39,7 @@ Returns the opposite of the given number. If the value is a [boolean](./User-Doc
 `-pos -> pos`<br>
 Returns a new [pos](./User-Documentation:-Types#pos) object with all components multiplied by -1.
 
-## `~` (negation)
+## `~` (bitwise negation)
 `~int_like -> int_like`<br>
 Inverts all bits of the given [int](./User-Documentation:-Types#int).
 
