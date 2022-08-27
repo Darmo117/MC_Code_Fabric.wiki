@@ -16,6 +16,21 @@ The following generic types are used:
 
 &#42; in all arithmetic operations, [booleans](./User-Documentation:-Types#boolean) are implicitly converted to [ints](./User-Documentation:-Types#int).
 
+The following binary operators have an assignment equivalent:
+- `+`/`+=`
+- `-`/`-=`
+- `*`/`*=`
+- `/`/`/=`
+- `//`/`//=`
+- `%`/`%=`
+- `**`/`**=`
+- `&`/`&=`
+- `|`/`|=`
+- `^`/`^=`
+- `<<`/`<<=`
+- `>>`/`>>=`
+- `>>>`/`>>>=`
+
 # Unary Operators
 ## `-` (minus)
 `-number_like -> number_like`<br>
