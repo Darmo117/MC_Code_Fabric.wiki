@@ -745,8 +745,8 @@ They are the objects through which scripts can interact with blocks, entities, e
 
 World instances may be accessed through various global variables:
 - `OVERWORLD`: The overworld dimension.
-- `THE_NETHER`: The nether dimension.
-- `THE_END`: The end dimensionn.
+- `THE_NETHER`: The Nether dimension.
+- `THE_END`: The End dimension.
 - `DIM`: The dimension the script is running in.
 - `DIMS`: A [map](#map) object containing all loaded dimensions, i.e. all vanilla dimensions as well as the ones defined by enabled datapacks and active mods, if any. Each [map](#map) entry associates the dimension’s ID (e.g.: `minecraft:overworld`) to the world dimension object itself.
 
