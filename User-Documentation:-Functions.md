@@ -19,6 +19,20 @@ Returns the arc cosine of the given value.
 - `x`: A value to get the arc cosine of.
 - Returns: The angle in radians between 0 and π.
 
+# `all`
+**Signature**: `all(any it, function p) -> boolean`
+
+Returns true if the provided function returns a truthy value for all values of the given iterable or if the iterable is empty; false otherwise.
+- `it`: An iterable object.
+- `p`: A predicate function that returns true or false for a given value.
+
+# `any`
+**Signature**: `any(any it, function p) -> boolean`
+
+Returns true if the provided function returns a truthy value for any value of the given iterable; false otherwise or if the iterable is empty.
+- `it`: An iterable object.
+- `p`: A predicate function that returns true or false for a given value.
+
 # `asin`
 **Signature**: `asin(float x) -> float`
 
@@ -149,6 +163,14 @@ Returns the natural logarithm (base *e*) of a value.
 Returns the base 10 logarithm of a value.
 - `x`: A number.
 
+# `map`
+**Signature**: `map(any it, function f) -> list`
+
+Applies the given function to each element of the given iterable object.
+- `it`: An iterable object.
+- `f`: A function that takes in a value and returns a value.
+- Returns: A new list object containing the transformed elements.
+
 # `max`
 **Signature**: `max(any o) -> any`
 
@@ -198,9 +220,17 @@ Returns a random [int](./User-Documentation:-Types#int) in the given range. Boun
 **Signature**: `range(int start, int end, int step) -> range`
 
 Returns a [range](./User-Documentation:-Types#range) object. Meant to be used primarily in for-loop statements. Range objects are reusable. The shortcut syntax `start:end:step` can also be used.
-- `start`: The first value.
-- `end`: The last value.
+- `start`: The first value (included).
+- `end`: The last value (excluded).
 - `step`: The increment step. May be negative.
+
+# `reduce`
+**Signature**: `reduce(any it, function f, any init) -> any`
+
+Applies the given reduce operation on an iterable object starting with the given accumulator value.
+- `it`: An iterable object.
+- `f`: A function that combines the accumulator (1st arg.) with a value from the iterable (2nd arg.).
+- `init`: Initial value of the accumulator.
 
 # `reversed`
 **Signature**: `reversed(list|string o) -> any`
@@ -362,6 +392,12 @@ Converts an iterable object into a [set](./User-Documentation:-Types#set). If th
 Returns the string representation of an object.
 - `o`: The object to convert.
 - Returns: The representation of the object.
+
+# `type_of`
+**Signature**: `type_of(any? o) -> string`
+
+Returns a string that corresponds to the type of the given value.
+- `o`: The value to get the type of.
 
 # `unescape`
 **Signature**: `unescape(string s) -> string`
