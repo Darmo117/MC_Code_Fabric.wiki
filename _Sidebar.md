@@ -12,6 +12,6 @@
   - [User Documentation](./User-Documentation)
     - [Types](./User-Documentation:-Types)
     - [Operators](./User-Documentation:-Operators)
-    - [Functions](./User-Documentation:-Functions)
+    - [Functions](./User-Documentation:-Builtin-Functions)
   - [Developper Documentation](./Developper-Documentation)
 - [Commands](./Commands)
