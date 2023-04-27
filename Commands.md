@@ -69,7 +69,7 @@
   </tr>
   <tr>
     <td><code>list</code></td>
-    <td>*None*</td>
+    <td><span style="font-style: italic">None</span></td>
     <td>Lists the names of all running scripts.</td>
     <td>No scripts are running.</td>
     <td>Number of running scripts</td>
