@@ -44,37 +44,68 @@ You can use the instruction `del` to delete a variable whenever you want:
 If the variable to delete does not exist, an error will be raised.
 
 # Operators
-One important aspect of the language is that all assigment operators perform a *copy* of the value before assigning it to the variable.
+The language features many operators to transform data. Those familiar with languages of the C and Python families will recognize them easily.
 
-There exist three types of operators: unary, binary and ternary. *Notice*: operators followed by <sup>†</sup> may have a different meaning or may not be available for some types. The definitions given in the following lists are generic and may vary for some types. See the [doc](./User-Documentation:-Types) for more details
+The table below lists all available operators along with their number of operands. Operators are sorted from highest to lowest precedence. Operators on the same line have the same precedence.
 
-One important aspect of the language is that all assigment operators perform a *copy* of the value before assigning it to the variable.
+<table>
+  <thead>
+    <tr>
+      <th>Operators</th>
+      <th>Number of operands</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="border-top-width: 3px">
+      <td><code>-</code> <code>~</code> <code>not</code></td>
+      <td>1</td>
+    </tr>
+    <tr style="border-top-width: 3px">
+      <td><code>**</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>*</code> <code>/</code> <code>//</code> <code>%</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>+</code> <code>-</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>&amp;</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>|</code> <code>^</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>&lt;&lt;</code> <code>&gt;&gt;</code> <code>&gt;&gt;&gt;</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>in</code> <code>not in</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>==</code> <code>!=</code> <code>&lt;</code> <code>&lt;=</code> <code>&gt;</code> <code>&gt;=</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>and</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>or</code></td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
 
-There are 2 unary operators:
-- `-a`<sup>†</sup>: opposite of `a`
-- `not a`<sup>†</sup>: negation of `a`
+The assignment opertor is <code>:=</code>. There also exist shorthand assigment operators for most arithmetic operators:
+<code>**=</code> <code>*=</code> <code>/=</code> <code>//=</code> <code>%=</code> <code>+=</code> <code>-=</code> <code>&=</code> <code>|=</code> <code>^=</code> <code>&lt;&lt;=</code> <code>&gt;&gt;=</code> <code>&gt;&gt;&gt;=</code>
 
-16 binary operators + 8 assigment operators:
-- `a := b`: assign a copy of `b` to `a`
-- `a + b`<sup>†</sup>: sum of `a` and `b` (assigment operator: `+=`)
-- `a - b`<sup>†</sup>: difference of `a` and `b` (assigment operator: `-=`)
-- `a * b`<sup>†</sup>: product of `a` and `b` (assigment operator: `*=`)
-- `a / b`<sup>†</sup>: division of `a` by `b` (assigment operator: `/=`)
-- `a // b`<sup>†</sup>: integer division of `a` by `b` (assigment operator: `//=`)
-- `a % b`<sup>†</sup>: remainder of the integer divison of `a` by `b` (assigment operator: `%=`)
-- `a ^ b`<sup>†</sup>: `a` to the power of `b` (assigment operator: `^=`)
-- `a == b`: check whether `a` is equal to `b`
-- `a != b`: check whether `a` is not equal to `b`
-- `a > b`<sup>†</sup>: check whether `a` is greater than `b`
-- `a >= b`<sup>†</sup>: check whether `a` is greater than or equal to `b`
-- `a < b`<sup>†</sup>: check whether `a` is less than `b`
-- `a <= b`<sup>†</sup>: check whether `a` is less than or equal to `b`
-- `a in b`<sup>†</sup>: check whether `b` contains `a`
-- `a and b`: check whether both `a` and `b` evaluate to true
-- `a or b`: check whether `a` or `b` or both evaluate to true
-- `a[b]`<sup>†</sup>: return the value of `a` for the key `b`
-
-1 ternary operator:
-- `a[b] <op> c`<sup>†</sup>: assign the value `c` to the key `b` of `a`. `<op>` may be any of the assigment operators defined above.
+**Notice**: All assigment operators perform a *copy* of the right-hand value before assigning it to the left-hand variable.
 
 Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
