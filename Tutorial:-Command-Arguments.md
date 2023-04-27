@@ -16,6 +16,6 @@ Going back to the `compare.mccode` example above, one could get the two argument
 const P1 := to_float($0);
 const P2 := to_float($1);
 ```
-We do not really need to bother with `$_` as this script always expects only two arguments.
+We do not really need to bother with `$_` as this script always expects only two arguments but it may be usefull in scripts that accept a variable number of arguments.
 
 Other tutorials are available on [this page](./Tutorials). For the full language documentation, see [this page](./User-Documentation).
