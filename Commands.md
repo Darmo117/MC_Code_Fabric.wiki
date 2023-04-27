@@ -55,7 +55,7 @@
     <td><code>set</code></td>
     <td><code>&lt;program name&gt; &lt;variable name&gt; &lt;value&gt;</code></td>
     <td>Sets the value of the specified variable.</td>
-    <td>No script with the specified name is running, the variable does not exist or is not public or is not editable.</td>
+    <td>No script with the specified name is running, the variable does not exist, is not public or is not editable.</td>
     <td>1</td>
     <td>0</td>
   </tr>
@@ -63,13 +63,13 @@
     <td><code>delete</code></td>
     <td><code>&lt;program name&gt; &lt;variable name&gt;</code></td>
     <td>Deletes the specified variable.</td>
-    <td>No script with the specified name is running, the variable does not exist or is not public or is not deletable.</td>
+    <td>No script with the specified name is running, the variable does not exist, is not public or is not deletable.</td>
     <td>1</td>
     <td>0</td>
   </tr>
   <tr>
     <td><code>list</code></td>
-    <td>None</td>
+    <td>*None*</td>
     <td>Lists the names of all running scripts.</td>
     <td>No scripts are running.</td>
     <td>Number of running scripts</td>
