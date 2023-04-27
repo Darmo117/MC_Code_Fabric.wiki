@@ -16,20 +16,68 @@ The following generic types are used:
 
 &#42; in all arithmetic operations, [booleans](./User-Documentation:-Types#boolean) are implicitly converted to [ints](./User-Documentation:-Types#int).
 
-The following binary operators have an assignment equivalent:
-- `+`/`+=`
-- `-`/`-=`
-- `*`/`*=`
-- `/`/`/=`
-- `//`/`//=`
-- `%`/`%=`
-- `**`/`**=`
-- `&`/`&=`
-- `|`/`|=`
-- `^`/`^=`
-- `<<`/`<<=`
-- `>>`/`>>=`
-- `>>>`/`>>>=`
+# Precedence
+The table below lists all available operators along with their number of operands. Operators are sorted from highest to lowest precedence. Operators on the same line have the same precedence.
+
+<table>
+  <thead>
+    <tr>
+      <th>Operators</th>
+      <th>Number of operands</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="border-top-width: 3px">
+      <td><code>-</code> <code>~</code> <code>not</code></td>
+      <td>1</td>
+    </tr>
+    <tr style="border-top-width: 3px">
+      <td><code>**</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>*</code> <code>/</code> <code>//</code> <code>%</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>+</code> <code>-</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>&amp;</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>|</code> <code>^</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>&lt;&lt;</code> <code>&gt;&gt;</code> <code>&gt;&gt;&gt;</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>in</code> <code>not in</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>==</code> <code>!=</code> <code>&lt;</code> <code>&lt;=</code> <code>&gt;</code> <code>&gt;=</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>and</code></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td><code>or</code></td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
+
+The assignment opertor is <code>:=</code>. There also exist shorthand assigment operators for most arithmetic operators:
+<code>**=</code> <code>*=</code> <code>/=</code> <code>//=</code> <code>%=</code> <code>+=</code> <code>-=</code> <code>&=</code> <code>|=</code> <code>^=</code> <code>&lt;&lt;=</code> <code>&gt;&gt;=</code> <code>&gt;&gt;&gt;=</code>
+
+**Notice**: All assigment operators perform a *copy* of the right-hand value before assigning it to the left-hand variable.
 
 # Unary Operators
 ## `-` (minus)
