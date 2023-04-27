@@ -5,10 +5,12 @@ wait <time>;
 ```
 `<time>` should be an expression that evaluates to an integer. Its value indicates the number of ticks the script should pause for (e.g. `wait 10;` will pause the script for 10 game ticks). If the time is less than 1 tick, an error will be raised.
 
+This instruction is required if you have an infinite loop in your script, otherwise the game would freeze and potentially crash.
+
 This instruction cannot be used inside functions or modules. Doing so will raise an error at runtime.
 
 # Scheduling
-Scripts can be scheduled to run again after a specific time interval after it terminated. For instance, you may want that your script runs twice with a 2 seconds interval between each execution. Simply write this instruction at the top of the script file:
+Scripts can be scheduled to run again after a specific time interval after it terminated. For instance, you may want your script to run twice with a 2 seconds interval between both executions. Simply write this as the first instruction of your script:
 ```
 schedule 40 repeat 2;
 ```
