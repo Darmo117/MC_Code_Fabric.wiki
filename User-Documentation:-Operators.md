@@ -44,7 +44,7 @@ Returns a new [pos](./User-Documentation:-Types#pos) object with all components 
 Inverts all bits of the given [int](./User-Documentation:-Types#int).
 
 ## `not`
-`-any -> bool`<br>
+`not any -> bool`<br>
 Returns the [boolean](./User-Documentation:-Types#boolean) negation of the value after it has been evaluated as a boolean.
 
 # Binary Operators
