@@ -450,8 +450,13 @@ When converted to a [`string`](#string), the resulting representation is parsabl
 
 A range is an iterable object that returns values in between two bounds with a certain step.
 
-Ranges can be iterated over in `for` loops and are accepted by the [`len`](./User-Documention:-Functions#len) function.
+Their main use is within `for` loops. They are accepted by the [`len`](./User-Documention:-Functions#len) function.
 When evaluated as a [`boolean`](#boolean), an empty range yields `false` while non-empty range yield `true`.
+
+There are two ways to create a range object: through the [`range`](./User-Documention:-Functions#range) function or with
+a dedicated syntax:
+- `start:end` creates a range object from `start` (inclusive) to `end` (exclusive) with a step of 1.
+- `start:end:step` creates a range object from `start` (inclusive) to `end` (exclusive) with a step of `step`.
 
 ## Properties
 
@@ -738,7 +743,7 @@ None
 Represents the world dimension (overworld, nether, end, etc.) a script is running in.
 It is the object through which scripts can interact with blocks, entities, etc.
 
-The unique `world` instance is accessible through a constant named `WORLD`.
+The script’s `world` instance within which it is running is accessible through a constant named `WORLD`.
 
 ## Properties
 
@@ -991,7 +996,7 @@ same name as the rule, prefixed with `gr_`.
     </td>
   </tr>
   <tr>
-    <td id="world.get_entities_data"><code>get_entities_data(string targets) -> int?</code></td>
+    <td id="world.get_entities_data"><code>get_entities_data(string targets) -> list?</code></td>
     <td>
       Fetches the data of all entities that matched the given selector.
       <ul>
@@ -1001,14 +1006,14 @@ same name as the rule, prefixed with `gr_`.
     </td>
   </tr>
   <tr>
-    <td id="world.locate_structure"><code>locate_structure(string structure_id, pos around, int radius, boolean skip_existing_chunks) -> pos?</code></td>
+    <td id="world.locate_structure"><code>locate_structure(string structure_id, pos around, int radius, boolean skip_already_discovered) -> pos?</code></td>
     <td>
       Returns the coordinates of the closest structure around the given point.
       <ul>
         <li><code>structure_id</code>: ID of the structure to find.</li>
         <li><code>around</code>: Position to look around of.</li>
         <li><code>radius</code>: Search radius around the position.</li>
-        <li><code>skip_existing_chunks</code>: Whether to skip existing chunks during the search.</li>
+        <li><code>skip_already_discovered</code>: Whether to skip structures that were previously discovered.</li>
         <li>Returns: The position of the nearest structure of desired type or null if an error occured.</li>
       </ul>
     </td>
@@ -1028,7 +1033,7 @@ same name as the rule, prefixed with `gr_`.
   <tr>
     <td id="world.execute"><code>execute(string name, any args...) -> int?</code></td>
     <td>
-      Executes a command. See the <a href="https://minecraft.fandom.com/wiki/Minecraft_Wiki">Minecraft Wiki</a> for more information.
+      Executes a command and returns its result value. See the <a href="https://minecraft.fandom.com/wiki/Minecraft_Wiki">Minecraft Wiki</a> for more information.
       The `/trigger` command is not accepted and will raise an error.
       <ul>
         <li><code>name</code>: Name of the command to execute. Must not include the / character.</li>
