@@ -3,4 +3,4 @@ This page is aimed at people that may want to use the MC Code language in-game. 
 This documentation is split in the following topics:
 - [Types](./User-Documentation:-Types)
 - [Operators](./User-Documentation:-Operators)
-- [Functions](./User-Documentation:-Functions)
+- [Builtin Functions](./User-Documentation:-Builtin-Functions)
