@@ -13,7 +13,7 @@
   </tr>
   <tr>
     <td><code>run</code></td>
-    <td><code>&lt;program name&gt; [as &lt;alias&gt;] &lt;arguments&gt;</code></td>
+    <td><code>&lt;program name&gt; [as &lt;alias&gt;] [&lt;arguments&gt;]</code></td>
     <td>Loads and runs a script.</td>
     <td>The script file does not exist or a script with the same name is already loaded.</td>
     <td>1</td>
